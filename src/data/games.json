@@ -1,0 +1,202 @@
+[
+  {
+    "id": 101,
+    "title": "Valorant",
+    "price": 150,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PC"],
+    "rating": 4.3,
+    "releaseDate": "2020-10-15"
+  },
+  {
+    "id": 102,
+    "title": "Free Fire",
+    "price": 125,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PC", "Xbox"],
+    "rating": 4.9,
+    "releaseDate": "2015-9-19"
+  },
+  {
+    "id": 204,
+    "title": "Chess",
+    "price": 0,
+    "categoryId": 4,
+    "isFeatured": false,
+    "platforms": ["PC", "Phone"],
+    "rating": 5,
+    "releaseDate": "2010-4-18"
+  },
+  {
+    "id": 211,
+    "title": "FCM",
+    "price": 30,
+    "categoryId": 2,
+    "isFeatured": true,
+    "platforms": ["PC", "Xbox", "PS5", "Phone"],
+    "rating": 4.7,
+    "releaseDate": "2022-10-15"
+  },
+  {
+    "id": 401,
+    "title": "FC2",
+    "price": 15,
+    "categoryId": 2,
+    "isFeatured": true,
+    "platforms": ["PC"],
+    "rating": 3,
+    "releaseDate": "2020-10-15"
+  },
+  {
+    "id": 309,
+    "title": "FF10",
+    "price": 151,
+    "categoryId": 5,
+    "isFeatured": false,
+    "platforms": ["PS5", "Xbox"],
+    "rating": 2.4,
+    "releaseDate": "2020-10-26"
+  },
+  {
+    "id": 1102,
+    "title": "FF1",
+    "price": 124,
+    "categoryId": 1,
+    "isFeatured": false,
+    "platforms": ["PC"],
+    "rating": 1.4,
+    "releaseDate": "2010-10-15"
+  },
+  {
+    "id": 101412,
+    "title": "FF4",
+    "price": 1521,
+    "categoryId": 4,
+    "isFeatured": true,
+    "platforms": ["PC", "PS2"],
+    "rating": 3.1,
+    "releaseDate": "2022-10-16"
+  },
+  {
+    "id": 1025,
+    "title": "FF15",
+    "price": 1239,
+    "categoryId": 1,
+    "isFeatured": false,
+    "platforms": ["PC", "Xbox"],
+    "rating": 4.1,
+    "releaseDate": "2018-10-15"
+  },
+  {
+    "id": 10112,
+    "title": "FF16",
+    "price": 153,
+    "categoryId": 2,
+    "isFeatured": false,
+    "platforms": ["Xbox"],
+    "rating": 1.6,
+    "releaseDate": "2020-10-14"
+  },
+  {
+    "id": 10190,
+    "title": "FF19",
+    "price": 752,
+    "categoryId": 5,
+    "isFeatured": true,
+    "platforms": ["PS5"],
+    "rating": 4.5,
+    "releaseDate": "2020-12-15"
+  },
+  {
+    "id": 1041,
+    "title": "Ludo",
+    "price": 1561,
+    "categoryId": 4,
+    "isFeatured": false,
+    "platforms": ["PC"],
+    "rating": 3.5,
+    "releaseDate": "2020-11-15"
+  },
+  {
+    "id": 1201,
+    "title": "FF190",
+    "price": 15,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PC"],
+    "rating": 2.5,
+    "releaseDate": "2020-10-15"
+  },
+  {
+    "id": 1014,
+    "title": "FF151",
+    "price": 132,
+    "categoryId": 3,
+    "isFeatured": true,
+    "platforms": ["PC", "Phone"],
+    "rating": 1.5,
+    "releaseDate": "2020-10-15"
+  },
+  {
+    "id": 1101,
+    "title": "FF113",
+    "price": 15,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PS5"],
+    "rating": 3.6,
+    "releaseDate": "2020-10-25"
+  },
+  {
+    "id": 1019,
+    "title": "FF124",
+    "price": 154,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["Phone"],
+    "rating": 4.1,
+    "releaseDate": "2020-09-15"
+  },
+  {
+    "id": 10110,
+    "title": "FF18",
+    "price": 16,
+    "categoryId": 2,
+    "isFeatured": true,
+    "platforms": ["Xbox"],
+    "rating": 4.5,
+    "releaseDate": "2020-11-15"
+  },
+  {
+    "id": 1015,
+    "title": "FF191",
+    "price": 13,
+    "categoryId": 4,
+    "isFeatured": false,
+    "platforms": ["PC", "Phone"],
+    "rating": 2.1,
+    "releaseDate": "2020-10-16"
+  },
+  {
+    "id": 1017,
+    "title": "FF171",
+    "price": 152,
+    "categoryId": 5,
+    "isFeatured": false,
+    "platforms": ["PC", "PS5"],
+    "rating": 1.5,
+    "releaseDate": "2024-10-15"
+  },
+  {
+    "id": 1014,
+    "title": "FF1191",
+    "price": 151,
+    "categoryId": 4,
+    "isFeatured": true,
+    "platforms": ["Phone"],
+    "rating": 4.1,
+    "releaseDate": "2023-10-15"
+  }
+]

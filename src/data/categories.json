@@ -1,0 +1,36 @@
+[
+  {
+    "id": 1,
+    "name": "FPS",
+    "description": "First Person Shooter",
+    "totalGames": 8
+  },
+
+  {
+    "id": 2,
+    "name": "Sports",
+    "description": "Sports",
+    "totalGames": 4
+  },
+
+  {
+    "id": 3,
+    "name": "Puzzle",
+    "description": "Puzzles",
+    "totalGames": 1
+  },
+
+  {
+    "id": 4,
+    "name": "Board Games",
+    "description": "Board Games",
+    "totalGames": 5
+  },
+
+  {
+    "id": 5,
+    "name": "Adventure",
+    "description": "First Person Shooter",
+    "totalGames": 3
+  }
+]
